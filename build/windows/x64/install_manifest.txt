@@ -1,0 +1,16 @@
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/icudtl.dat
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/flutter_windows.dll
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.json
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/download%20(1).jpg
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/download%20(2).jpg
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/download.jpg
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/paper.png
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/rock.png
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/scissors.png
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+C:/flutter/rock_paper_scissors/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag
